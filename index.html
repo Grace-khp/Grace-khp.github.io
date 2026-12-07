@@ -1,1 +1,326 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Grace Kang — IT student interested in data analytics and cloud computing."><title>Grace Kang | Portfolio</title><link rel="stylesheet" href="style.css"><script defer src="projects.js"></script><script defer src="app.js"></script></head><body><header><nav class="wrap"><a class="logo" href="#home">GK<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div></nav></header><main id="home"><section class="hero wrap"><div><p class="eyebrow">SINGAPORE · NYP INFORMATION TECHNOLOGY</p><h1>Grace Kang<span>.</span></h1><h2>Data Analytics &amp;<br>Cloud Computing</h2><p class="lead">Exploring how data, technology and analytical thinking can solve real-world problems.</p><div class="actions"><a class="btn" href="#projects">Explore my work ↓</a><a class="btn outline" href="resume.pdf">View résumé</a></div></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 340 280"><g stroke="#bed1e5" stroke-width="1"><path d="M30 50H310M30 100H310M30 150H310M30 200H310M30 250H310"/></g><g fill="#a6c2de"><rect x="45" y="174" width="34" height="76" rx="5"/><rect x="99" y="139" width="34" height="111" rx="5"/><rect x="153" y="155" width="34" height="95" rx="5"/><rect x="207" y="100" width="34" height="150" rx="5"/><rect x="261" y="65" width="34" height="185" rx="5"/></g><path d="M62 155L116 120L170 135L224 78L278 43" fill="none" stroke="#295a8c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#295a8c"><circle cx="62" cy="155" r="6"/><circle cx="116" cy="120" r="6"/><circle cx="170" cy="135" r="6"/><circle cx="224" cy="78" r="6"/><circle cx="278" cy="43" r="6"/></g></svg><small> curiosity → evidence → insight</small></div></section><section class="band" id="about"><div class="wrap section"><p class="eyebrow">01 / ABOUT</p><h2>Curiosity meets logic.</h2><div class="split"><p>I am an Information Technology student at Nanyang Polytechnic specialising in Cloud Computing, with a strong interest in data analytics and mathematics. I enjoy identifying patterns, analysing trends and turning complex information into practical solutions.</p><p>My experience spans database management, full-stack development and user-centred design. I am eager to apply these skills in industry and deepen my understanding of data and cloud technologies.</p></div></div></section><section class="wrap section" id="projects"><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects &amp; explorations</h2><p class="muted">From regulatory datasets to interactive applications.</p><div class="filters" aria-label="Filter projects"><button data-filter="All" aria-pressed="true">All</button><button data-filter="Data" aria-pressed="false">Data analytics</button><button data-filter="Development" aria-pressed="false">Development</button><button data-filter="Current" aria-pressed="false">In progress</button></div><div id="project-grid" class="grid"></div><noscript>Enable JavaScript to view the project gallery.</noscript></section><section class="band" id="skills"><div class="wrap section"><p class="eyebrow">03 / CAPABILITIES</p><h2>Technical toolkit</h2><div class="skillgrid"><article><h3>Data &amp; databases</h3><p>Python · SQL · PostgreSQL · Supabase · Power BI · Excel</p></article><article><h3>Cloud &amp; DevOps</h3><p>AWS fundamentals · EC2 · S3 · DynamoDB · IAM · Git · CI/CD</p></article><article><h3>Development</h3><p>JavaScript · HTML · CSS · React · Vite · Node.js · Express · Flask · Jinja · REST APIs</p></article><article><h3>Design &amp; quality</h3><p>Figma · Agile/Scrum · UI/UX · API/UI testing · SAST · Usability testing</p></article></div><p class="muted small">AWS services reflect coursework and hands-on learning, not professional certification.</p></div></section><section class="wrap section" id="credentials"><p class="eyebrow">04 / LEARNING</p><h2>Credentials &amp; achievements</h2><div class="credential-grid" id="credential-grid"></div><p class="muted small">FinTech finalist certificate pending release. AWS training badges and practice completion are not the AWS Certified Cloud Practitioner certification.</p></section><section class="band"><div class="wrap section"><p class="eyebrow">05 / EXPERIENCE</p><h2>Work &amp; education</h2><div class="split"><div><h3>Work experience</h3><article class="timeline"><h4>Hostess &amp; Server · Noci Pasta Bar</h4><p class="muted">Oct 2025 – Present · Part-time</p><p>Guest services, hospitality, teamwork and adaptability.</p></article><article class="timeline"><h4>Sales Associate · Pandora</h4><p class="muted">Aug 2023 – Nov 2025 · Part-time</p><p>Customer communication, product recommendations and upselling.</p></article></div><div><h3>Education</h3><article class="timeline"><h4>Nanyang Polytechnic</h4><p class="muted">2024 – 2028 (expected)</p><p>Diploma in Computing · Cloud specialisation</p></article><article class="timeline"><h4>Nanyang Polytechnic Foundation Programme</h4><p class="muted">2023 – 2024</p></article></div></div></div></section><section class="wrap section contact" id="contact"><p class="eyebrow">06 / CONTACT</p><h2>Let's connect.</h2><p>Interested in opportunities to learn and contribute in data analytics and cloud computing.</p><div class="actions"><a class="btn" href="mailto:gracekanghp@gmail.com">Email me</a><a class="btn outline" href="https://www.linkedin.com/in/grace-kang-a8417435b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></section></main><footer><div class="wrap">© 2026 Grace Kang · Student portfolio</div></footer><dialog id="detail"><button class="close" aria-label="Close project">×</button><div id="detail-content"></div></dialog></body></html>
+<!doctype html>
+<html lang="en">
+
+  <!-- Document metadata and dependencies -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Grace Kang — Information Technology student specialising in Cloud Computing with interests in data analytics and software development.">
+    <title>Grace Kang | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="projects.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Site navigation -->
+    <header class="site-header">
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="logo" href="#home">Grace K<span>.</span></a>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#credentials">Achievements</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+
+      <!-- Hero and animated wave -->
+      <section class="hero" id="home">
+        <div class="hero-dots dots-left" aria-hidden="true">
+        </div>
+        <div class="hero-dots dots-right" aria-hidden="true">
+        </div>
+        <div class="wave-field" aria-hidden="true">
+          <svg viewBox="0 0 1440 480" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="wave" x1="0" y1="1" x2="1" y2="0">
+                <stop stop-color="#263b68" stop-opacity=".12"/>
+                <stop offset=".5" stop-color="#15274d" stop-opacity=".52"/>
+                <stop offset="1" stop-color="#25385f" stop-opacity=".2"/>
+              </linearGradient>
+            </defs>
+            <g class="wave-lines" fill="none" stroke="url(#wave)">
+              <path d="M-80 310.0 C 175 180.0, 290 430.0, 535 345.0 S 865 80.0, 1120 125.0 S 1370 250.0, 1520 55.0" stroke-width="0.9"/>
+              <path d="M-80 311.9 C 175 184.2, 290 431.2, 535 346.1 S 865 84.1, 1120 127.9 S 1370 248.3, 1520 58.6" stroke-width="0.9"/>
+              <path d="M-80 313.8 C 175 188.4, 290 432.4, 535 347.2 S 865 88.2, 1120 130.8 S 1370 246.6, 1520 62.2" stroke-width="0.9"/>
+              <path d="M-80 315.7 C 175 192.6, 290 433.6, 535 348.3 S 865 92.3, 1120 133.7 S 1370 244.9, 1520 65.8" stroke-width="0.9"/>
+              <path d="M-80 317.6 C 175 196.8, 290 434.8, 535 349.4 S 865 96.4, 1120 136.6 S 1370 243.2, 1520 69.4" stroke-width="0.9"/>
+              <path d="M-80 319.5 C 175 201.0, 290 436.0, 535 350.5 S 865 100.5, 1120 139.5 S 1370 241.5, 1520 73.0" stroke-width="0.9"/>
+              <path d="M-80 321.4 C 175 205.2, 290 437.2, 535 351.6 S 865 104.6, 1120 142.4 S 1370 239.8, 1520 76.6" stroke-width="0.9"/>
+              <path d="M-80 323.3 C 175 209.4, 290 438.4, 535 352.7 S 865 108.7, 1120 145.3 S 1370 238.1, 1520 80.2" stroke-width="0.9"/>
+              <path d="M-80 325.2 C 175 213.6, 290 439.6, 535 353.8 S 865 112.8, 1120 148.2 S 1370 236.4, 1520 83.8" stroke-width="0.9"/>
+              <path d="M-80 327.1 C 175 217.8, 290 440.8, 535 354.9 S 865 116.9, 1120 151.1 S 1370 234.7, 1520 87.4" stroke-width="0.9"/>
+              <path d="M-80 329.0 C 175 222.0, 290 442.0, 535 356.0 S 865 121.0, 1120 154.0 S 1370 233.0, 1520 91.0" stroke-width="0.9"/>
+              <path d="M-80 330.9 C 175 226.2, 290 443.2, 535 357.1 S 865 125.1, 1120 156.9 S 1370 231.3, 1520 94.6" stroke-width="0.9"/>
+              <path d="M-80 332.8 C 175 230.4, 290 444.4, 535 358.2 S 865 129.2, 1120 159.8 S 1370 229.6, 1520 98.2" stroke-width="0.9"/>
+              <path d="M-80 334.7 C 175 234.6, 290 445.6, 535 359.3 S 865 133.3, 1120 162.7 S 1370 227.9, 1520 101.8" stroke-width="0.9"/>
+              <path d="M-80 336.6 C 175 238.8, 290 446.8, 535 360.4 S 865 137.4, 1120 165.6 S 1370 226.2, 1520 105.4" stroke-width="0.9"/>
+              <path d="M-80 338.5 C 175 243.0, 290 448.0, 535 361.5 S 865 141.5, 1120 168.5 S 1370 224.5, 1520 109.0" stroke-width="0.9"/>
+              <path d="M-80 340.4 C 175 247.2, 290 449.2, 535 362.6 S 865 145.6, 1120 171.4 S 1370 222.8, 1520 112.6" stroke-width="0.9"/>
+              <path d="M-80 342.3 C 175 251.4, 290 450.4, 535 363.7 S 865 149.7, 1120 174.3 S 1370 221.1, 1520 116.2" stroke-width="0.9"/>
+              <path d="M-80 344.2 C 175 255.6, 290 451.6, 535 364.8 S 865 153.8, 1120 177.2 S 1370 219.4, 1520 119.8" stroke-width="0.9"/>
+              <path d="M-80 346.1 C 175 259.8, 290 452.8, 535 365.9 S 865 157.9, 1120 180.1 S 1370 217.7, 1520 123.4" stroke-width="0.9"/>
+              <path d="M-80 348.0 C 175 264.0, 290 454.0, 535 367.0 S 865 162.0, 1120 183.0 S 1370 216.0, 1520 127.0" stroke-width="0.9"/>
+              <path d="M-80 349.9 C 175 268.2, 290 455.2, 535 368.1 S 865 166.1, 1120 185.9 S 1370 214.3, 1520 130.6" stroke-width="0.9"/>
+              <path d="M-80 351.8 C 175 272.4, 290 456.4, 535 369.2 S 865 170.2, 1120 188.8 S 1370 212.6, 1520 134.2" stroke-width="0.9"/>
+              <path d="M-80 353.7 C 175 276.6, 290 457.6, 535 370.3 S 865 174.3, 1120 191.7 S 1370 210.9, 1520 137.8" stroke-width="0.9"/>
+              <path d="M-80 355.6 C 175 280.8, 290 458.8, 535 371.4 S 865 178.4, 1120 194.6 S 1370 209.2, 1520 141.4" stroke-width="0.9"/>
+              <path d="M-80 357.5 C 175 285.0, 290 460.0, 535 372.5 S 865 182.5, 1120 197.5 S 1370 207.5, 1520 145.0" stroke-width="0.9"/>
+              <path d="M-80 359.4 C 175 289.2, 290 461.2, 535 373.6 S 865 186.6, 1120 200.4 S 1370 205.8, 1520 148.6" stroke-width="0.9"/>
+              <path d="M-80 361.3 C 175 293.4, 290 462.4, 535 374.7 S 865 190.7, 1120 203.3 S 1370 204.1, 1520 152.2" stroke-width="0.9"/>
+              <path d="M-80 363.2 C 175 297.6, 290 463.6, 535 375.8 S 865 194.8, 1120 206.2 S 1370 202.4, 1520 155.8" stroke-width="0.9"/>
+              <path d="M-80 365.1 C 175 301.8, 290 464.8, 535 376.9 S 865 198.9, 1120 209.1 S 1370 200.7, 1520 159.4" stroke-width="0.9"/>
+              <path d="M-80 367.0 C 175 306.0, 290 466.0, 535 378.0 S 865 203.0, 1120 212.0 S 1370 199.0, 1520 163.0" stroke-width="0.9"/>
+              <path d="M-80 368.9 C 175 310.2, 290 467.2, 535 379.1 S 865 207.1, 1120 214.9 S 1370 197.3, 1520 166.6" stroke-width="0.9"/>
+              <path d="M-80 370.8 C 175 314.4, 290 468.4, 535 380.2 S 865 211.2, 1120 217.8 S 1370 195.6, 1520 170.2" stroke-width="0.9"/>
+              <path d="M-80 372.7 C 175 318.6, 290 469.6, 535 381.3 S 865 215.3, 1120 220.7 S 1370 193.9, 1520 173.8" stroke-width="0.9"/>
+              <path d="M-80 374.6 C 175 322.8, 290 470.8, 535 382.4 S 865 219.4, 1120 223.6 S 1370 192.2, 1520 177.4" stroke-width="0.9"/>
+              <path d="M-80 376.5 C 175 327.0, 290 472.0, 535 383.5 S 865 223.5, 1120 226.5 S 1370 190.5, 1520 181.0" stroke-width="0.9"/>
+              <path d="M-80 378.4 C 175 331.2, 290 473.2, 535 384.6 S 865 227.6, 1120 229.4 S 1370 188.8, 1520 184.6" stroke-width="0.9"/>
+              <path d="M-80 380.3 C 175 335.4, 290 474.4, 535 385.7 S 865 231.7, 1120 232.3 S 1370 187.1, 1520 188.2" stroke-width="0.9"/>
+              <path d="M-80 382.2 C 175 339.6, 290 475.6, 535 386.8 S 865 235.8, 1120 235.2 S 1370 185.4, 1520 191.8" stroke-width="0.9"/>
+              <path d="M-80 384.1 C 175 343.8, 290 476.8, 535 387.9 S 865 239.9, 1120 238.1 S 1370 183.7, 1520 195.4" stroke-width="0.9"/>
+              <path d="M-80 386.0 C 175 348.0, 290 478.0, 535 389.0 S 865 244.0, 1120 241.0 S 1370 182.0, 1520 199.0" stroke-width="0.9"/>
+              <path d="M-80 387.9 C 175 352.2, 290 479.2, 535 390.1 S 865 248.1, 1120 243.9 S 1370 180.3, 1520 202.6" stroke-width="0.9"/>
+              <path d="M-80 389.8 C 175 356.4, 290 480.4, 535 391.2 S 865 252.2, 1120 246.8 S 1370 178.6, 1520 206.2" stroke-width="0.9"/>
+              <path d="M-80 391.7 C 175 360.6, 290 481.6, 535 392.3 S 865 256.3, 1120 249.7 S 1370 176.9, 1520 209.8" stroke-width="0.9"/>
+            </g>
+          </svg>
+        </div>
+        <div class="wrap hero-content">
+          <p class="eyebrow hero-kicker">HELLO, I'M <span></span></p>
+          <h1>Grace Kang<span class="spark" aria-hidden="true">✦</span></h1>
+          <p class="hero-role">Information Technology Student</p>
+          <div class="hero-interests">
+            <span>Data Analytics</span>
+            <span>Cloud Computing</span>
+            <span>Software Development</span>
+          </div>
+          <p class="lead">Turning data into meaningful insights and ideas into practical solutions.</p>
+          <p class="hero-location">NANYANG POLYTECHNIC <span>·</span> SINGAPORE</p>
+        </div>
+      </section>
+
+      <!-- About and action buttons -->
+      <section class="wrap section about" id="about">
+        <div class="about-grid">
+          <div>
+            <p class="eyebrow">01 / INTRODUCTION</p>
+            <h2 class="section-title">About me</h2>
+            <div class="about-copy">
+              <p>I’m an Information Technology student at Nanyang Polytechnic specialising in Cloud Computing, with a strong interest in data analytics and mathematics.</p>
+              <p>I enjoy identifying patterns, analysing trends and solving problems through logical thinking. With experience in database management, full-stack development and user-centred design, I’m eager to apply technology to meaningful real-world challenges.</p>
+            </div>
+          </div>
+          <div class="about-actions">
+            <a class="btn" href="resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
+            <a class="btn outline" href="#projects">View projects <span aria-hidden="true">→</span></a>
+            <a class="btn outline" href="#contact">Contact me <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="facts">
+          <article>
+            <span class="fact-icon" aria-hidden="true">◇</span>
+            <div>
+              <h3>Education</h3>
+              <p>Nanyang Polytechnic</p>
+              <small>Diploma in Computing · 2024–2028 (expected)</small>
+            </div>
+          </article>
+          <article>
+            <span class="fact-icon" aria-hidden="true">▱</span>
+            <div>
+              <h3>Specialisation</h3>
+              <p>Cloud Computing</p>
+            </div>
+          </article>
+          <article>
+            <span class="fact-icon" aria-hidden="true">✳</span>
+            <div>
+              <h3>Interests</h3>
+              <p>Data analytics · Cloud · Mathematics</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Technical skills -->
+      <section class="wrap section skills" id="skills">
+        <div class="skills-panel">
+          <p class="eyebrow">02 / CAPABILITIES</p>
+          <h2 class="section-title">Technical skills</h2>
+          <div class="skillgrid">
+            <article>
+              <h3>Programming</h3>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SQL</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+            </article>
+            <article>
+              <h3>Development</h3>
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Jinja</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </article>
+            <article>
+              <h3>Cloud &amp; DevOps</h3>
+              <div class="tags">
+                <span class="tag">AWS fundamentals</span>
+                <span class="tag">EC2</span>
+                <span class="tag">S3</span>
+                <span class="tag">IAM</span>
+                <span class="tag">DynamoDB</span>
+                <span class="tag">Git</span>
+                <span class="tag">CI/CD</span>
+              </div>
+            </article>
+            <article>
+              <h3>Data &amp; databases</h3>
+              <div class="tags">
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Supabase</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">Excel</span>
+              </div>
+            </article>
+            <article>
+              <h3>Design &amp; quality</h3>
+              <div class="tags">
+                <span class="tag">Figma</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Agile/Scrum</span>
+                <span class="tag">API/UI testing</span>
+                <span class="tag">SAST</span>
+              </div>
+            </article>
+          </div>
+          <p class="small muted">AWS skills reflect coursework and hands-on learning.</p>
+        </div>
+      </section>
+
+      <!-- Project gallery and filters -->
+      <section class="wrap section" id="projects">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2 class="section-title">Projects &amp; explorations</h2>
+        <p class="muted">From regulatory datasets and ESG analytics to interactive applications.</p>
+        <div class="filters" aria-label="Filter projects">
+          <button data-filter="All" aria-pressed="true">All projects</button>
+          <button data-filter="Data" aria-pressed="false">Data analytics</button>
+          <button data-filter="Development" aria-pressed="false">Development</button>
+          <button data-filter="Current" aria-pressed="false">In progress</button>
+        </div>
+        <div id="project-grid" class="grid">
+        </div>
+        <noscript>Enable JavaScript to view the project gallery.</noscript>
+      </section>
+
+      <!-- Credentials and achievements -->
+      <section class="credential-section" id="credentials">
+        <div class="wrap section">
+          <p class="eyebrow">04 / LEARNING &amp; RECOGNITION</p>
+          <div class="credential-layout">
+            <div>
+              <h2 class="section-title">Certifications &amp; badges</h2>
+              <div class="credential-grid" id="credential-grid">
+              </div>
+              <p class="muted small">AWS training and practice completion are not the AWS Certified Cloud Practitioner professional certification.</p>
+            </div>
+            <aside>
+              <h2 class="section-title">Achievements</h2>
+              <article class="achievement primary">
+                <span aria-hidden="true">★</span>
+                <div>
+                  <h3>CGSI PolyFinTech100 API Hackathon</h3>
+                  <p>Category finalist · 2026</p>
+                  <small>Certificate pending release</small>
+                </div>
+              </article>
+              <article class="achievement">
+                <span aria-hidden="true">◇</span>
+                <div>
+                  <h3>DSTA BrainHack CODE_EXP</h3>
+                  <p>Participant · Beginner · 2026</p>
+                </div>
+              </article>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work and education -->
+      <section class="wrap section" id="experience">
+        <p class="eyebrow">05 / MY JOURNEY</p>
+        <h2 class="section-title">Work &amp; education</h2>
+        <div class="split">
+          <div>
+            <h3>Work experience</h3>
+            <article class="timeline">
+              <h4>Hostess &amp; Server · Noci Pasta Bar</h4>
+              <p class="muted">Oct 2025 – Present · Part-time</p>
+              <p>Guest services, hospitality, teamwork and adaptability.</p>
+            </article>
+            <article class="timeline">
+              <h4>Sales Associate · Pandora</h4>
+              <p class="muted">Aug 2023 – Nov 2025 · Part-time</p>
+              <p>Customer communication, product recommendations and upselling.</p>
+            </article>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <article class="timeline">
+              <h4>Nanyang Polytechnic</h4>
+              <p class="muted">2024–2028 (expected)</p>
+              <p>Diploma in Computing · Cloud specialisation</p>
+            </article>
+            <article class="timeline">
+              <h4>Nanyang Polytechnic Foundation Programme</h4>
+              <p class="muted">2023–2024</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact footer -->
+    <footer id="contact">
+      <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 36 C230 -20 350 85 590 48 S990 -8 1190 46 S1380 69 1440 38 V80 H0Z" fill="#14213e"/>
+      </svg>
+      <div class="wrap footer-content">
+        <div>
+          <p class="eyebrow">06 / CONTACT</p>
+          <h2>Let's connect.</h2>
+          <p>Open to learning and contributing in data analytics and cloud computing.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:gracekanghp@gmail.com">Email me <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/grace-kang-a8417435b" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/Grace-khp" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        </div>
+        <small class="copyright">© 2026 Grace Kang · Student portfolio</small>
+      </div>
+    </footer>
+
+    <!-- Project detail dialog -->
+    <dialog id="detail" aria-label="Project details">
+      <button class="close" aria-label="Close project">×</button>
+      <div id="detail-content">
+      </div>
+    </dialog>
+  </body>
+</html>
